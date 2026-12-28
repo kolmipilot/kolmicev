@@ -1,0 +1,25 @@
+name = "kolmipilot's Combat Engineering Vehicles"
+author = "kolmipilot"
+prefix = "kolmicev"
+mainprefix = "z"
+
+[version]
+path = "addons/main/script_version.hpp"
+git_hash = 0
+
+[files]
+include = [
+    "mod.cpp",
+    "meta.cpp",
+    "LICENSE.md",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+]
+exclude = []
+
+[hemtt.release]
+folder = "kolmicev"
+
+[properties]
+author = "kolmipilot"
+url = "https://github.com/kolmipilot/kolmicev"

@@ -1,0 +1,95 @@
+<!-- markdownlint-disable MD033 -->
+
+<h1 align="center">kolmipilot's Combat Engineering Vehicles</h1>
+<p align="center">
+    <a href="https://github.com/kolmipilot/kolmicev/releases/latest">
+        <img src="https://img.shields.io/badge/Version-1.0.0-blue?style=flat-square" alt="kolmipilot's Combat Engineering Vehicles Version">
+    </a>
+    <a href="https://github.com/kolmipilot/kolmicev/issues">
+        <img src="https://img.shields.io/github/issues-raw/kolmipilot/kolmicev.svg?style=flat-square&label=Issues" alt="kolmipilot's Combat Engineering Vehicles Issues">
+    </a>
+    <!-- Enable after the first Steam Workshop upload and replace TMP_MOD_ID:
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=TMP_MOD_ID">
+        <img src="https://img.shields.io/steam/downloads/TMP_MOD_ID.svg?style=flat-square&label=Downloads" alt="kolmipilot's Combat Engineering Vehicles Downloads">
+    </a>
+    -->
+    <a href="https://github.com/kolmipilot/kolmicev/blob/main/LICENSE.md">
+        <img src="https://files.bistudio.com/public/05cc43a8-c3a7-4355-b138-1a6b5a557da8-1" alt="kolmipilot's Combat Engineering Vehicles License">
+    </a>
+    <br>
+    <img src="https://img.shields.io/github/actions/workflow/status/kolmipilot/kolmicev/hemtt.yml?style=flat-square&label=HEMTT" alt="HEMTT check">
+    <img src="https://img.shields.io/github/actions/workflow/status/kolmipilot/kolmicev/style-check.yml?style=flat-square&label=Validate" alt="Validate tools">
+</p>
+
+<p align="center">
+    <b>Requires <a href="https://github.com/CBATeam/CBA_A3/releases/latest">CBA A3</a> and <a href="https://github.com/acemod/ACE3/releases/latest">ACE3</a></b>
+</p>
+
+**kolmipilot's Combat Engineering Vehicles** puts three vehicles for combat engineers into one Arma 3 mod: one opens the lane, one bridges the gap, one brings back what broke down.
+
+| Vehicle | Job | Also available alone |
+|---|---|---|
+| **M1150 ABV** | Clears lanes through minefields with a plow and line charges, and marks them | [kolmiabv](https://github.com/kolmipilot/kolmiabv) |
+| **M1110 JAB** | Lays a 19.2 m bridge that carries tanks, and picks it up again | [kolmijab](https://github.com/kolmipilot/kolmijab) |
+| **M88A2 Hercules** | Lifts, winches, tows and repairs damaged vehicles | [kolmihercules](https://github.com/kolmipilot/kolmihercules) |
+
+All of them come in woodland and sand.
+
+## Pack or separate mods?
+
+The pack contains the same signed files as the separate mods, with the same class names. Missions made with a separate mod work with the pack and the other way round. Load **either** the pack **or** the separate mods.
+
+## Quick start
+
+1. Find the vehicles in Eden or Zeus under BLUFOR, NATO, Tanks.
+2. Take a seat and open the ACE self interaction menu. The Hercules also has its functions in the scroll menu.
+
+The [guide](./docs/GUIDE.md) shows how the three work together and links to the guide of each vehicle.
+
+## Known limits
+
+* Use either this pack or the separate mods. Loading both brings nothing, and an older separate copy can take the place of the newer one.
+* None of the vehicles has been tested with several players at once or with players who join a running mission.
+* AI drives the vehicles but does not use their engineering equipment.
+
+## Building
+
+This repository holds the pack's own small addon and the list of mods in it, [`sources.toml`](./sources.toml). The vehicles stay in their own repositories.
+
+1. Release the three source mods, or download their release zips into one folder.
+2. Run this command in the project folder:
+
+```powershell
+python tools/build_pack.py
+```
+
+With downloaded zips, add `--from <folder>`. The result is `releases/@kolmicev` and a zip beside it. This needs [HEMTT](https://hemtt.dev/installation/index.html) and Python 3.11 or later.
+
+## Requirements
+
+* **Arma 3:** 2.20 or later, or newer if your ACE3 version asks for it
+* **CBA A3:** 3.19.0 or later
+* **ACE3**
+
+Everyone on a server needs the mod, and so does the server. The release contains the server key in `keys`.
+
+## Documentation
+
+* [Guide](./docs/GUIDE.md) - Which vehicle for what, and links to the guides of the vehicles
+* [Changelog](./CHANGELOG.md)
+* [Specification](./SPECIFICATION.md) and [open work](./TODO.md)
+* For developers: [HEMTT](./docs/skills/hemtt/skill.md), [Arma 3](./docs/skills/arma3/skill.md), [CBA](./docs/skills/cba/skill.md), [ACE3](./docs/skills/ace/skill.md)
+
+## Contributing
+
+See the [Contributing Setup & Guidelines](./.github/CONTRIBUTING.md).
+
+## Credits
+
+The hulls of the M1150 ABV and the M1110 JAB are derived from ["M1150 ABV Breacher – US Army (WARNO mod)"](https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8) by [rran81](https://sketchfab.com/rran81). All other parts are kolmipilot's own work.
+
+Based on A3_Mod_Template by WOJTEK885. Includes header files from [CBA_A3](https://github.com/CBATeam/CBA_A3) and development tools derived from [ACE3](https://github.com/acemod/ACE3).
+
+## License
+
+kolmipilot's Combat Engineering Vehicles is licensed under [APL-ND](./LICENSE.md). The hulls by rran81 are not covered by this license. Some files come from other projects and keep their own licenses, see [Third-party notices](./THIRD-PARTY-NOTICES.md).

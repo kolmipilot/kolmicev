@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "a3ref": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "a3ref-mcp"
+      ]
+    },
+    "blender": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "mcp-for-blender",
+        "run"
+      ]
+    }
+  }
+}

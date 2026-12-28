@@ -1,0 +1,24 @@
+# The mods this pack is made of. tools/build_pack.py takes their signed releases from here.
+# `path` is the local project folder, relative to this file. Its `releases` folder is searched
+# for `<prefix>_v<version>.zip`. Use `--from <folder>` for zips downloaded from GitHub.
+
+[[source]]
+prefix = "kolmiabv"
+name = "kolmipilot's Assault Breacher Vehicle"
+version = "1.0.0"
+url = "https://github.com/kolmipilot/kolmiabv"
+path = "../../kolmi-abv/kolmiabv"
+
+[[source]]
+prefix = "kolmijab"
+name = "kolmipilot's Joint Assault Bridge"
+version = "1.0.0"
+url = "https://github.com/kolmipilot/kolmijab"
+path = "../../kolmi-jab/kolmijab"
+
+[[source]]
+prefix = "kolmihercules"
+name = "kolmipilot's M88A2 Hercules"
+version = "1.0.0"
+url = "https://github.com/kolmipilot/kolmihercules"
+path = "../../kolmi-hercules/kolmihercules"

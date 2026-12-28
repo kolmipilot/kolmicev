@@ -1,0 +1,42 @@
+[h1]kolmipilot's Combat Engineering Vehicles[/h1]
+Three vehicles for combat engineers in one mod: one opens the lane, one bridges the gap, one brings back what broke down.
+
+[b]This pack contains the same files as the separate mods. Load either the pack or the separate mods, not both.[/b]
+
+[h2]Features[/h2]
+[list]
+[*]M1150 ABV: mine plow, line charges, lane marking, .50 cal M2 and reactive armour
+[*]M1110 JAB: working 19.2 m bridge that carries tanks and can be picked up from either end
+[*]M88A2 Hercules: crane, winch, towing and ACE repair
+[*]Woodland and sand paint for all three
+[/list]
+
+[h2]How to use it[/h2]
+[list]
+[*]Find the vehicles in Eden or Zeus under BLUFOR, NATO, Tanks
+[*]Use the ACE self interaction menu while you sit in the vehicle. The Hercules also uses the scroll menu
+[*]Missions made with the separate mods work with the pack
+[/list]
+
+[h2]Required mods[/h2]
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=450814997]CBA_A3[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=463939057]ACE3[/url]
+[/list]
+
+[h2]Known limits[/h2]
+[list]
+[*]Use either this pack or the separate mods. Loading both brings nothing, and an older separate copy can take the place of the newer one.
+[*]None of the vehicles has been tested with several players at once or with players who join a running mission.
+[*]AI drives the vehicles but does not use their engineering equipment.
+[/list]
+
+[h2]Links[/h2]
+[list]
+[*][url=https://github.com/kolmipilot/kolmicev]Source code, guide and bug reports on GitHub[/url]
+[/list]
+
+[h2]Credits and license[/h2]
+Hulls of the ABV and the JAB derived from "M1150 ABV Breacher – US Army (WARNO mod)" by [url=https://sketchfab.com/rran81]rran81[/url]: https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8
+Everything else by kolmipilot.
+Licensed under APL-ND. Do not reupload.

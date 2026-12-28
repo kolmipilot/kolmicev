@@ -1,0 +1,26 @@
+#define MAINPREFIX z
+#define PREFIX kolmicev
+#define MOD_NAME kolmipilot's Combat Engineering Vehicles
+#define AUTHOR "kolmipilot"
+
+#define REQUIRED_VERSION 2.20
+#define REQUIRED_CBA_VERSION {3,19,0}
+#define REQUIRED_SOURCE_VERSION {1,0,0}
+
+#include "script_version.hpp"
+
+#define VERSION     MAJOR.MINOR
+#define VERSION_STR MAJOR.MINOR.PATCH.BUILD
+#define VERSION_AR  MAJOR,MINOR,PATCH,BUILD
+
+#ifndef COMPONENT_BEAUTIFIED
+    #define COMPONENT_BEAUTIFIED COMPONENT
+#endif
+#ifdef SUBCOMPONENT
+    #ifndef SUBCOMPONENT_BEAUTIFIED
+        #define SUBCOMPONENT_BEAUTIFIED SUBCOMPONENT
+    #endif
+    #define COMPONENT_NAME QUOTE(MOD_NAME - COMPONENT_BEAUTIFIED (SUBCOMPONENT_BEAUTIFIED))
+#else
+    #define COMPONENT_NAME QUOTE(MOD_NAME - COMPONENT_BEAUTIFIED)
+#endif
