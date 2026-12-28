@@ -8,11 +8,9 @@
     <a href="https://github.com/kolmipilot/kolmicev/issues">
         <img src="https://img.shields.io/github/issues-raw/kolmipilot/kolmicev.svg?style=flat-square&label=Issues" alt="kolmipilot's Combat Engineering Vehicles Issues">
     </a>
-    <!-- Enable after the first Steam Workshop upload and replace TMP_MOD_ID:
-    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=TMP_MOD_ID">
-        <img src="https://img.shields.io/steam/downloads/TMP_MOD_ID.svg?style=flat-square&label=Downloads" alt="kolmipilot's Combat Engineering Vehicles Downloads">
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3865304707">
+        <img src="https://img.shields.io/steam/downloads/3865304707.svg?style=flat-square&label=Downloads" alt="kolmipilot's Combat Engineering Vehicles Downloads">
     </a>
-    -->
     <a href="https://github.com/kolmipilot/kolmicev/blob/main/LICENSE.md">
         <img src="https://files.bistudio.com/public/05cc43a8-c3a7-4355-b138-1a6b5a557da8-1" alt="kolmipilot's Combat Engineering Vehicles License">
     </a>
@@ -29,9 +27,9 @@
 
 | Vehicle | Job | Also available alone |
 |---|---|---|
-| **M1150 ABV** | Clears lanes through minefields with a plow and line charges, and marks them | [kolmiabv](https://github.com/kolmipilot/kolmiabv) |
-| **M1110 JAB** | Lays a 19.2 m bridge that carries tanks, and picks it up again | [kolmijab](https://github.com/kolmipilot/kolmijab) |
-| **M88A2 Hercules** | Lifts, winches, tows and repairs damaged vehicles | [kolmihercules](https://github.com/kolmipilot/kolmihercules) |
+| **M1150 ABV** | Clears lanes through minefields with a plow and line charges, and marks them | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865303015), [GitHub](https://github.com/kolmipilot/kolmiabv) |
+| **M1110 JAB** | Lays a 19.2 m bridge that carries tanks, and picks it up again | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865308529), [GitHub](https://github.com/kolmipilot/kolmijab) |
+| **M88A2 Hercules** | Lifts, winches, tows and repairs damaged vehicles | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865307469), [GitHub](https://github.com/kolmipilot/kolmihercules) |
 
 All of them come in woodland and sand.
 

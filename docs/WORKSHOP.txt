@@ -34,6 +34,9 @@ Three vehicles for combat engineers in one mod: one opens the lane, one bridges 
 [h2]Links[/h2]
 [list]
 [*][url=https://github.com/kolmipilot/kolmicev]Source code, guide and bug reports on GitHub[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3865303015]kolmipilot's Assault Breacher Vehicle, separate[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3865308529]kolmipilot's Joint Assault Bridge, separate[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3865307469]kolmipilot's M88A2 Hercules, separate[/url]
 [/list]
 
 [h2]Credits and license[/h2]

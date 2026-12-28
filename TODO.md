@@ -18,6 +18,6 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 
 ## 2. Release
 
-- [ ] Upload to the Steam Workshop (kolmipilot), then replace `TMP_MOD_ID` in `docs/README.md` and enable the badge.
+- [x] Upload to the Steam Workshop (kolmipilot), item 3865304707, with the link and badge in the README (2026-12-28).
 - [ ] Create the GitHub repository `kolmipilot/kolmicev`. The links in the project already point to it.
 - [ ] Before anything is public: written permission of rran81 that covers the ABV, the JAB and this pack (kolmipilot).
