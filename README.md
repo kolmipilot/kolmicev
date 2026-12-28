@@ -3,7 +3,7 @@
 <h1 align="center">kolmipilot's Combat Engineering Vehicles</h1>
 <p align="center">
     <a href="https://github.com/kolmipilot/kolmicev/releases/latest">
-        <img src="https://img.shields.io/badge/Version-1.0.2-blue?style=flat-square" alt="kolmipilot's Combat Engineering Vehicles Version">
+        <img src="https://img.shields.io/badge/Version-1.1.0-blue?style=flat-square" alt="kolmipilot's Combat Engineering Vehicles Version">
     </a>
     <a href="https://github.com/kolmipilot/kolmicev/issues">
         <img src="https://img.shields.io/github/issues-raw/kolmipilot/kolmicev.svg?style=flat-square&label=Issues" alt="kolmipilot's Combat Engineering Vehicles Issues">

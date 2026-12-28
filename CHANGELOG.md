@@ -2,6 +2,11 @@
 
 Versions follow `major.minor.patch`.
 
+## 1.1.0 - 2026-12-28
+
+- Contains kolmipilot's Assault Breacher Vehicle 1.1.0, Joint Assault Bridge 1.1.0 and M88A2 Hercules 1.1.0, all with 3D cabin panels
+- The notices record that the hull author's permission covers the Joint Assault Bridge and this pack
+
 ## 1.0.2 - 2026-12-28
 
 - Contains kolmipilot's Assault Breacher Vehicle 1.0.1 and kolmipilot's M88A2 Hercules 1.0.1, both with a corrected M2
