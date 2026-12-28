@@ -2,6 +2,11 @@
 
 Versions follow `major.minor.patch`.
 
+## 1.1.2 - 2026-12-28
+
+- Contains kolmipilot's M88A2 Hercules 1.1.2. Fixed in it: deleting a Hercules now also removes its hook, cables and tow bar, and a vehicle that was lifted, winched or towed gets its brakes back
+- The Assault Breacher Vehicle and the Joint Assault Bridge stay at 1.1.1
+
 ## 1.1.1 - 2026-12-28
 
 - New icon
