@@ -83,6 +83,5 @@ US Army (WARNO mod)" by [rran81](https://sketchfab.com/rran81):
 
 https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8
 
-They are not covered by the license in `LICENSE.md`. The author gave permission for
-kolmipilot's Assault Breacher Vehicle, on condition of credit. Whether it also covers
-the Joint Assault Bridge and this pack has not been confirmed.
+They are used with the author's permission, on condition of credit, and are not covered
+by the license in `LICENSE.md`.

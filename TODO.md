@@ -19,5 +19,6 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 ## 2. Release
 
 - [x] Upload to the Steam Workshop (kolmipilot), item 3865304707, with the link and badge in the README (2026-12-28).
-- [ ] Create the GitHub repository `kolmipilot/kolmicev`. The links in the project already point to it.
-- [ ] Before anything is public: written permission of rran81 that covers the ABV, the JAB and this pack (kolmipilot).
+- [x] Create the GitHub repository `kolmipilot/kolmicev` and push to it (2026-12-28).
+- [x] Permission of rran81 covers the ABV, the JAB and this pack (confirmed by kolmipilot, 2026-12-28).
+- [ ] Keep a copy of rran81's written permission (kolmipilot).
