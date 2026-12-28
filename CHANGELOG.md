@@ -2,6 +2,11 @@
 
 Versions follow `major.minor.patch`.
 
+## 1.0.2 - 2026-12-28
+
+- Contains kolmipilot's Assault Breacher Vehicle 1.0.1 and kolmipilot's M88A2 Hercules 1.0.1, both with a corrected M2
+- kolmipilot's Joint Assault Bridge 1.0.0 is unchanged
+
 ## 1.0.1 - 2026-12-28
 
 - The pack warns if a separate vehicle mod is loaded beside it in an older version, or if files of two versions are mixed. The same version beside the pack does no harm.
