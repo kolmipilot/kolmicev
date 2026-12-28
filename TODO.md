@@ -13,7 +13,8 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 
 - [ ] Approve the name and `SPECIFICATION.md` (kolmipilot).
 - [ ] Logo `logo_kolmicev_ca.paa` (kolmipilot), then add it to `mod.cpp` and `.hemtt/project.toml`.
-- [ ] Look at the three vehicles in the game with only the pack loaded (kolmipilot, or by an agent once the PC is free).
+- [x] Look at the three vehicles in the game with only the pack loaded, and at the warning beside old separate mods (2026-12-28, one player).
+- [ ] Try the pack with several players and with one who joins a running game.
 
 ## 2. Release
 
