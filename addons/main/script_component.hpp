@@ -7,3 +7,6 @@
 // #define ENABLE_PERFORMANCE_COUNTERS
 
 #include "script_macros.hpp"
+
+// The vehicle mods in the pack. tools/build_pack.py checks that the versions are those in sources.toml
+#define SOURCES [["kolmiabv", [1, 0, 0]], ["kolmijab", [1, 0, 0]], ["kolmihercules", [1, 0, 0]]]

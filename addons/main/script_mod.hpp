@@ -5,7 +5,6 @@
 
 #define REQUIRED_VERSION 2.20
 #define REQUIRED_CBA_VERSION {3,19,0}
-#define REQUIRED_SOURCE_VERSION {1,0,0}
 
 #include "script_version.hpp"
 

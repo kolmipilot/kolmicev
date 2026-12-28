@@ -2,6 +2,11 @@
 
 Versions follow `major.minor.patch`.
 
+## 1.0.1 - 2026-12-28
+
+- The pack warns if a separate vehicle mod is loaded beside it in an older version, or if files of two versions are mixed. The same version beside the pack does no harm.
+- The vehicles are unchanged.
+
 ## 1.0.0 - 2026-12-28
 
 First release.

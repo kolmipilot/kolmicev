@@ -4,8 +4,16 @@
         <Key ID="STR_KOLMICEV_Main_DisplayName">
             <English>Main</English>
         </Key>
+        <Key ID="STR_KOLMICEV_Main_Mixed">
+            <English>%1 is loaded twice, in versions that do not match. Turn the separate mod off, it is already in Combat Engineering Vehicles.</English>
+            <Polish>%1 jest załadowany dwa razy, w niepasujących do siebie wersjach. Wyłącz osobny mod, jest już w Combat Engineering Vehicles.</Polish>
+        </Key>
         <Key ID="STR_KOLMICEV_Main_ModName">
             <English>kolmipilot's Combat Engineering Vehicles</English>
+        </Key>
+        <Key ID="STR_KOLMICEV_Main_Older">
+            <English>An old copy of %1 is active: %2 instead of %3. Turn the separate mod off, it is already in Combat Engineering Vehicles.</English>
+            <Polish>Działa stara kopia moda %1: %2 zamiast %3. Wyłącz osobny mod, jest już w Combat Engineering Vehicles.</Polish>
         </Key>
         <Key ID="STR_KOLMICEV_Main_Url">
             <English>https://github.com/kolmipilot/kolmicev</English>

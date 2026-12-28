@@ -36,6 +36,14 @@ def read_version() -> str:
     return ".".join(part.group(1) for part in parts)
 
 
+def check_versions(sources: list[dict]) -> None:
+    """The versions the pack asks for in the game must be the ones it contains."""
+    text = (ROOT / "addons" / "main" / "script_component.hpp").read_text(encoding="utf-8")
+    found = {name: ".".join(numbers.split(", ")) for name, numbers in re.findall(r'\["(\w+)", \[([\d, ]+)\]\]', text)}
+    if found != {source["prefix"]: source["version"] for source in sources}:
+        fail(f"SOURCES in addons/main/script_component.hpp does not match sources.toml: {found}")
+
+
 def add_source(source: dict, folder: Path | None, target: Path) -> None:
     """Copy the PBOs, signatures, keys and notices of one mod's release into the pack."""
     prefix = source["prefix"]
@@ -88,6 +96,7 @@ def main() -> None:
 
     sources = tomllib.loads((ROOT / "sources.toml").read_text(encoding="utf-8"))["source"]
     version = read_version()
+    check_versions(sources)
 
     command = ["hemtt", "release", "--no-archive"]
     if args.threads:

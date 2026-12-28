@@ -44,6 +44,6 @@ The pack contains four keys in `keys`: its own and one for each vehicle mod. The
 
 ## Known limits
 
-- Use either this pack or the separate mods. Loading both brings nothing, and an older separate copy can take the place of the newer one.
+- A separate vehicle mod beside the pack does no harm in the same version, but is not needed. If it is older, it can take the place of the newer one, and a message tells you to turn it off.
 - None of the vehicles has been tested with several players at once or with players who join a running mission.
 - AI drives the vehicles but does not use their engineering equipment.

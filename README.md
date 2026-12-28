@@ -3,7 +3,7 @@
 <h1 align="center">kolmipilot's Combat Engineering Vehicles</h1>
 <p align="center">
     <a href="https://github.com/kolmipilot/kolmicev/releases/latest">
-        <img src="https://img.shields.io/badge/Version-1.0.0-blue?style=flat-square" alt="kolmipilot's Combat Engineering Vehicles Version">
+        <img src="https://img.shields.io/badge/Version-1.0.1-blue?style=flat-square" alt="kolmipilot's Combat Engineering Vehicles Version">
     </a>
     <a href="https://github.com/kolmipilot/kolmicev/issues">
         <img src="https://img.shields.io/github/issues-raw/kolmipilot/kolmicev.svg?style=flat-square&label=Issues" alt="kolmipilot's Combat Engineering Vehicles Issues">
@@ -37,7 +37,7 @@ All of them come in woodland and sand.
 
 ## Pack or separate mods?
 
-The pack contains the same signed files as the separate mods, with the same class names. Missions made with a separate mod work with the pack and the other way round. Load **either** the pack **or** the separate mods.
+The pack contains the same signed files as the separate mods, with the same class names. Missions made with a separate mod work with the pack and the other way round. You need **either** the pack **or** the separate mods, not both.
 
 ## Quick start
 
@@ -48,7 +48,7 @@ The [guide](./docs/GUIDE.md) shows how the three work together and links to the 
 
 ## Known limits
 
-* Use either this pack or the separate mods. Loading both brings nothing, and an older separate copy can take the place of the newer one.
+* A separate vehicle mod beside the pack does no harm in the same version, but is not needed. If it is older, it can take the place of the newer one, and a message tells you to turn it off.
 * None of the vehicles has been tested with several players at once or with players who join a running mission.
 * AI drives the vehicles but does not use their engineering equipment.
 

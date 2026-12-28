@@ -1,7 +1,7 @@
 [h1]kolmipilot's Combat Engineering Vehicles[/h1]
 Three vehicles for combat engineers in one mod: one opens the lane, one bridges the gap, one brings back what broke down.
 
-[b]This pack contains the same files as the separate mods. Load either the pack or the separate mods, not both.[/b]
+[b]This pack contains the same files as the separate mods. You need either the pack or the separate mods, not both.[/b]
 
 [h2]Features[/h2]
 [list]
@@ -26,7 +26,7 @@ Three vehicles for combat engineers in one mod: one opens the lane, one bridges 
 
 [h2]Known limits[/h2]
 [list]
-[*]Use either this pack or the separate mods. Loading both brings nothing, and an older separate copy can take the place of the newer one.
+[*]A separate vehicle mod beside the pack does no harm in the same version, but is not needed. If it is older, it can take the place of the newer one, and a message tells you to turn it off.
 [*]None of the vehicles has been tested with several players at once or with players who join a running mission.
 [*]AI drives the vehicles but does not use their engineering equipment.
 [/list]

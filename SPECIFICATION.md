@@ -27,21 +27,23 @@ The pack takes over the signed release files of the three mods unchanged, instea
 - **C3.** Every vehicle has one source, its own repository. A fix is made there once.
 - **C4.** `sources.toml` lists the exact versions. `tools/build_pack.py` puts the release together and stops if a file, signature, key or notice is missing.
 
+- **C5.** Loading a separate vehicle mod beside the pack must not break anything (kolmipilot, 2026-12-28). The files have the same names, so the game loads each one only once, from the mod that comes last in its order. If that copy is older than the one in the pack, or if files of two copies are mixed, the player gets a message that names the mod to turn off.
+
 Rejected: copying the addons under a new prefix. Every model, texture and class would exist twice, missions would not be interchangeable, and each fix would have to be made twice.
 
 ## 3. Architecture
 
 | Part | Responsibility |
 |---|---|
-| `addons/main` | The pack's own addon. Requires the three vehicles and checks their versions with CBA. |
+| `addons/main` | The pack's own addon. Requires the three vehicles and warns about old or mixed copies of them. |
 | `sources.toml` | The mods in the pack and their versions. |
 | `tools/build_pack.py` | Builds the release. |
 
-There is no script code in the pack. Behaviour of the vehicles belongs in their own mods.
+The check in `addons/main` is the only script code in the pack. Behaviour of the vehicles belongs in their own mods.
 
 ## 4. Releasing a new version
 
 1. Release the changed vehicle in its own repository.
-2. Update its version in `sources.toml`. If the pack must not run with an older one, also raise `REQUIRED_SOURCE_VERSION` in `addons/main/script_mod.hpp`.
+2. Update its version in `sources.toml`. Enter the same version in `SOURCES` in `addons/main/script_component.hpp`.
 3. Raise the version in `addons/main/script_version.hpp` and add an entry to `CHANGELOG.md`.
 4. Run `python tools/build_pack.py`.
