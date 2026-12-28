@@ -1,5 +1,9 @@
 <!-- markdownlint-disable MD033 -->
 
+<p align="center">
+    <img src="./logo_kolmicev_ca.png" width="320" alt="Logo">
+</p>
+
 <h1 align="center">kolmipilot's Combat Engineering Vehicles</h1>
 <p align="center">
     <a href="https://github.com/kolmipilot/kolmicev/releases/latest">

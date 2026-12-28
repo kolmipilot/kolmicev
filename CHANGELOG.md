@@ -2,6 +2,11 @@
 
 Versions follow `major.minor.patch`.
 
+## 1.1.1 - 2026-12-28
+
+- New icon
+- Contains version 1.1.1 of all three vehicle mods, which got their own icons. The vehicles are unchanged
+
 ## 1.1.0 - 2026-12-28
 
 - Contains kolmipilot's Assault Breacher Vehicle 1.1.0, Joint Assault Bridge 1.1.0 and M88A2 Hercules 1.1.0, all with 3D cabin panels
