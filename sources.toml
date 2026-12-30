@@ -5,7 +5,7 @@
 [[source]]
 prefix = "kolmiabv"
 name = "kolmipilot's Assault Breacher Vehicle"
-version = "1.1.1"
+version = "1.2.0"
 url = "https://github.com/kolmipilot/kolmiabv"
 path = "../../kolmi-abv/kolmiabv"
 

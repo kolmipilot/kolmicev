@@ -10,7 +10,7 @@
 
 ## A breach with all three
 
-1. The **ABV** stops short of the minefield. The commander prepares, fires and detonates a line charge. The driver lowers the plow, switches lane marking on and drives the lane.
+1. The **ABV** stops short of the minefield. The commander prepares, fires and detonates a line charge. The driver or the commander lowers the plow and switches lane marking on, then the driver drives the lane.
 2. The **JAB** follows the flags to the gap and lays its bridge. The assault crosses. The JAB crosses last and picks the bridge up from the far side.
 3. The **Hercules** waits behind. It pulls damaged vehicles out of the lane with its winch and tows them back.
 
@@ -19,8 +19,7 @@
 | Vehicle | Where | Main entries |
 |---|---|---|
 | ABV, commander | ACE self interaction | Prepare launcher, Fire line charge, Detonate line charge |
-| ABV, driver | ACE self interaction | Raise/lower plow |
-| ABV, both | ACE self interaction | Switch lane marking on/off, spacing |
+| ABV, both | ACE self interaction | Raise/lower plow, Switch lane marking on/off, spacing |
 | JAB, both | ACE self interaction | Lay bridge, Pick up bridge, Stop and stow launcher |
 | Hercules, all | Scroll menu or ACE self interaction | Crane, spade, winch, tow |
 | Hercules, all | Page Up and Page Down | Raise and lower, pull in and let out |

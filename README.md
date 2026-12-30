@@ -7,7 +7,7 @@
 <h1 align="center">kolmipilot's Combat Engineering Vehicles</h1>
 <p align="center">
     <a href="https://github.com/kolmipilot/kolmicev/releases/latest">
-        <img src="https://img.shields.io/badge/Version-1.1.2-blue?style=flat-square" alt="kolmipilot's Combat Engineering Vehicles Version">
+        <img src="https://img.shields.io/badge/Version-1.2.0-blue?style=flat-square" alt="kolmipilot's Combat Engineering Vehicles Version">
     </a>
     <a href="https://github.com/kolmipilot/kolmicev/issues">
         <img src="https://img.shields.io/github/issues-raw/kolmipilot/kolmicev.svg?style=flat-square&label=Issues" alt="kolmipilot's Combat Engineering Vehicles Issues">
@@ -88,7 +88,7 @@ See the [Contributing Setup & Guidelines](./.github/CONTRIBUTING.md).
 
 ## Credits
 
-The hulls of the M1150 ABV and the M1110 JAB are derived from ["M1150 ABV Breacher – US Army (WARNO mod)"](https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8) by [rran81](https://sketchfab.com/rran81) All other parts are kolmipilot's own work.
+The hulls of the M1150 ABV and the M1110 JAB are derived from ["M1150 ABV Breacher – US Army (WARNO mod)"](https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8) by [rran81](https://sketchfab.com/rran81). All other parts are kolmipilot's own work.
 
 Based on A3_Mod_Template by WOJTEK885. Includes header files from [CBA_A3](https://github.com/CBATeam/CBA_A3) and development tools derived from [ACE3](https://github.com/acemod/ACE3).
 
