@@ -2,6 +2,11 @@
 
 Versions follow `major.minor.patch`.
 
+## 1.3.0 - 2026-12-30
+
+- Contains kolmipilot's Assault Breacher Vehicle 1.3.0: the plow protects the vehicle from the moment it starts to move down and in turns, one mine counts only once on the plow, damage goes to the part that was hit, a rocket in a reactive armour tile no longer destroys the vehicle, and the hull has an engine deck behind the turret
+- The Joint Assault Bridge stays at 1.1.1 and the M88A2 Hercules at 1.1.2
+
 ## 1.2.0 - 2026-12-30
 
 - Contains kolmipilot's Assault Breacher Vehicle 1.2.0: much more detailed model, a stronger plow that shows its damage and can be repaired with ACE and in Zeus, plow control for the commander, torn tracks, four spare tracks, working lights and lane marking without a limit
