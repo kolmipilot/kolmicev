@@ -18,10 +18,10 @@
 
 | Vehicle | Where | Main entries |
 |---|---|---|
-| ABV, commander | ACE self interaction | Prepare launcher, Fire line charge, Detonate line charge |
-| ABV, both | ACE self interaction | Raise/lower plow, Switch lane marking on/off, spacing |
-| JAB, both | ACE self interaction | Lay bridge, Pick up bridge, Stop and stow launcher |
-| Hercules, all | Scroll menu or ACE self interaction | Crane, spade, winch, tow |
+| ABV, commander | ACE self interaction or action menu | Prepare launcher, Fire line charge, Detonate line charge |
+| ABV, both | ACE self interaction or action menu | Raise/lower plow, Switch lane marking on/off, spacing |
+| JAB, both | ACE self interaction or action menu | Lay bridge, Pick up bridge, Stop and stow launcher |
+| Hercules, all | ACE self interaction or action menu | Crane, spade, winch, tow |
 | Hercules, all | Page Up and Page Down | Raise and lower, pull in and let out |
 
 Keys and settings are listed under the name of each separate mod, not under the name of the pack.
@@ -44,5 +44,5 @@ The pack contains four keys in `keys`: its own and one for each vehicle mod. The
 ## Known limits
 
 - A separate vehicle mod beside the pack does no harm in the same version, but is not needed. If it is older, it can take the place of the newer one, and a message tells you to turn it off.
-- None of the vehicles has been tested with several players at once or with players who join a running mission.
+- The vehicles have been tested with one player who joined a running mission, but not yet with several players at once.
 - AI drives the vehicles but does not use their engineering equipment.

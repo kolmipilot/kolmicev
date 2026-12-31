@@ -7,27 +7,27 @@ Three vehicles for combat engineers in one mod: one opens the lane, one bridges 
 [list]
 [*]M1150 ABV: mine plow, line charges, lane marking, .50 cal M2 and reactive armour
 [*]M1110 JAB: working 19.2 m bridge that carries tanks and can be picked up from either end
-[*]M88A2 Hercules: crane, winch, towing and ACE repair
+[*]M88A2 Hercules: crane, winch, towing and repair
 [*]Woodland and sand paint for all three
 [/list]
 
 [h2]How to use it[/h2]
 [list]
 [*]Find the vehicles in Eden or Zeus under BLUFOR, NATO, Tanks
-[*]Use the ACE self interaction menu while you sit in the vehicle. The Hercules also uses the scroll menu
+[*]While you sit in the vehicle, use the ACE self interaction menu, or the action menu (mouse wheel) without ACE
 [*]Missions made with the separate mods work with the pack
 [/list]
 
 [h2]Required mods[/h2]
 [list]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=450814997]CBA_A3[/url]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=463939057]ACE3[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=463939057]ACE3[/url] (optional)
 [/list]
 
 [h2]Known limits[/h2]
 [list]
 [*]A separate vehicle mod beside the pack does no harm in the same version, but is not needed. If it is older, it can take the place of the newer one, and a message tells you to turn it off.
-[*]None of the vehicles has been tested with several players at once or with players who join a running mission.
+[*]The vehicles have been tested with one player who joined a running mission, but not yet with several players at once.
 [*]AI drives the vehicles but does not use their engineering equipment.
 [/list]
 

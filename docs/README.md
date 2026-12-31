@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-    <b>Requires <a href="https://github.com/CBATeam/CBA_A3/releases/latest">CBA A3</a> and <a href="https://github.com/acemod/ACE3/releases/latest">ACE3</a></b>
+    <b>Requires <a href="https://github.com/CBATeam/CBA_A3/releases/latest">CBA A3</a></b>. Works with and without <a href="https://github.com/acemod/ACE3/releases/latest">ACE3</a>
 </p>
 
 **kolmipilot's Combat Engineering Vehicles** puts three vehicles for combat engineers into one Arma 3 mod: one opens the lane, one bridges the gap, one brings back what broke down.
@@ -44,14 +44,14 @@ The pack contains the same signed files as the separate mods, with the same clas
 ## Quick start
 
 1. Find the vehicles in Eden or Zeus under BLUFOR, NATO, Tanks.
-2. Take a seat and open the ACE self interaction menu. The Hercules also has its functions in the scroll menu.
+2. Take a seat and open the ACE self interaction menu, or the action menu (mouse wheel) if you play without ACE.
 
 The [guide](./docs/GUIDE.md) shows how the three work together and links to the guide of each vehicle.
 
 ## Known limits
 
 * A separate vehicle mod beside the pack does no harm in the same version, but is not needed. If it is older, it can take the place of the newer one, and a message tells you to turn it off.
-* None of the vehicles has been tested with several players at once or with players who join a running mission.
+* The vehicles have been tested with one player who joined a running mission, but not yet with several players at once.
 * AI drives the vehicles but does not use their engineering equipment.
 
 ## Building
@@ -69,9 +69,9 @@ With downloaded zips, add `--from <folder>`. The result is `releases/@kolmicev` 
 
 ## Requirements
 
-* **Arma 3:** 2.20 or later, or newer if your ACE3 version asks for it
+* **Arma 3:** 2.20 or later, or newer if you use an ACE3 version that asks for it
 * **CBA A3:** 3.19.0 or later
-* **ACE3**
+* **ACE3:** optional. With it, the functions are in its interaction menu, and its repair and cargo systems work with the vehicles
 
 Everyone on a server needs the mod, and so does the server. The release contains the server key in `keys`.
 
