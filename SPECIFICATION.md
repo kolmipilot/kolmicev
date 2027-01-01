@@ -18,9 +18,11 @@ This draft becomes the project's source of truth once kolmipilot approves it. Ta
 
 **[Decided] 2026-12-28.** One mod that is a compilation of the three vehicles: M1150 ABV, M1110 JAB and M88A2 Hercules. The name "Combat Engineering Vehicles" and the prefix `kolmicev` are **[Proposed]**.
 
+**[Decided] 2027-01-01.** The BREM-1 for OPFOR is the fourth vehicle of the pack.
+
 ## 2. How the pack is made [Proposed]
 
-The pack takes over the signed release files of the three mods unchanged, instead of copying their sources.
+The pack takes over the signed release files of the four mods unchanged, instead of copying their sources.
 
 - **C1.** Class names, addon names and settings are the same as in the separate mods. Missions work with either.
 - **C2.** The PBOs, signatures and keys are the same files. A server with the keys of the pack also accepts players with the separate mods of the same version.
@@ -35,7 +37,7 @@ Rejected: copying the addons under a new prefix. Every model, texture and class 
 
 | Part | Responsibility |
 |---|---|
-| `addons/main` | The pack's own addon. Requires the three vehicles and warns about old or mixed copies of them. |
+| `addons/main` | The pack's own addon. Requires the four vehicles and warns about old or mixed copies of them. |
 | `sources.toml` | The mods in the pack and their versions. |
 | `tools/build_pack.py` | Builds the release. |
 

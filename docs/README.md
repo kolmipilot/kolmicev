@@ -27,15 +27,16 @@
     <b>Requires <a href="https://github.com/CBATeam/CBA_A3/releases/latest">CBA A3</a></b>. Works with and without <a href="https://github.com/acemod/ACE3/releases/latest">ACE3</a>
 </p>
 
-**kolmipilot's Combat Engineering Vehicles** puts three vehicles for combat engineers into one Arma 3 mod: one opens the lane, one bridges the gap, one brings back what broke down.
+**kolmipilot's Combat Engineering Vehicles** puts four vehicles for combat engineers into one Arma 3 mod: one opens the lane, one bridges the gap, one brings back what broke down, and OPFOR has a recovery vehicle of its own.
 
 | Vehicle | Job | Also available alone |
 |---|---|---|
 | **M1150 ABV** | Clears lanes through minefields with a plow and line charges, and marks them | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865303015), [GitHub](https://github.com/kolmipilot/kolmiabv) |
 | **M1110 JAB** | Lays a 19.2 m bridge that carries tanks, and picks it up again | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865308529), [GitHub](https://github.com/kolmipilot/kolmijab) |
 | **M88A2 Hercules** | Lifts, winches, tows and repairs damaged vehicles | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865307469), [GitHub](https://github.com/kolmipilot/kolmihercules) |
+| **BREM-1** (OPFOR) | Lifts, winches, tows and repairs damaged vehicles, with a crane that turns | [GitHub](https://github.com/kolmipilot/kolmibrem) |
 
-All of them come in woodland and sand.
+The BLUFOR vehicles come in woodland and sand, the BREM-1 in green and three-colour camouflage.
 
 ## Pack or separate mods?
 
@@ -43,10 +44,10 @@ The pack contains the same signed files as the separate mods, with the same clas
 
 ## Quick start
 
-1. Find the vehicles in Eden or Zeus under BLUFOR, NATO, Tanks.
+1. Find the vehicles in Eden or Zeus under BLUFOR, NATO, Tanks, and the BREM-1 under OPFOR, CSAT, Tanks.
 2. Take a seat and open the ACE self interaction menu, or the action menu (mouse wheel) if you play without ACE.
 
-The [guide](./docs/GUIDE.md) shows how the three work together and links to the guide of each vehicle.
+The [guide](./docs/GUIDE.md) shows how they work together and links to the guide of each vehicle.
 
 ## Known limits
 
@@ -58,7 +59,7 @@ The [guide](./docs/GUIDE.md) shows how the three work together and links to the 
 
 This repository holds the pack's own small addon and the list of mods in it, [`sources.toml`](./sources.toml). The vehicles stay in their own repositories.
 
-1. Release the three source mods, or download their release zips into one folder.
+1. Release the four source mods, or download their release zips into one folder.
 2. Run this command in the project folder:
 
 ```powershell

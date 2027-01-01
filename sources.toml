@@ -22,3 +22,10 @@ name = "kolmipilot's M88A2 Hercules"
 version = "1.2.0"
 url = "https://github.com/kolmipilot/kolmihercules"
 path = "../../kolmi-hercules/kolmihercules"
+
+[[source]]
+prefix = "kolmibrem"
+name = "kolmipilot's BREM-1"
+version = "1.0.0"
+url = "https://github.com/kolmipilot/kolmibrem"
+path = "../../kolmi-brem/kolmibrem"

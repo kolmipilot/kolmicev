@@ -14,6 +14,7 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 - [ ] Approve the name and `SPECIFICATION.md` (kolmipilot).
 - [x] Logo `logo_kolmicev_ca.paa` in `mod.cpp` and `.hemtt/project.toml`, made from the mod's own models (2026-12-28).
 - [x] Look at the three vehicles in the game with only the pack loaded, and at the warning beside old separate mods (2026-12-28, one player).
+- [ ] BREM-1 added (2027-01-01). Look at it in the game with only the pack loaded.
 - [ ] Try the pack with several players and with one who joins a running game.
 
 ## 2. Release

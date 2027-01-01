@@ -249,7 +249,7 @@ Do not invent paths to assets that do not exist.
 
 ### Vehicles
 
-This repository contains no vehicles. They come from the releases of the three source mods listed in `sources.toml`. Change a vehicle in its own repository, release it there, then update the version here. Never copy vehicle files into this repository and never edit a PBO.
+This repository contains no vehicles. They come from the releases of the four source mods listed in `sources.toml`. Change a vehicle in its own repository, release it there, then update the version here. Never copy vehicle files into this repository and never edit a PBO.
 
 ---
 

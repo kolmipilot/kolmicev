@@ -1,5 +1,5 @@
 [h1]kolmipilot's Combat Engineering Vehicles[/h1]
-Three vehicles for combat engineers in one mod: one opens the lane, one bridges the gap, one brings back what broke down.
+Four vehicles for combat engineers in one mod: one opens the lane, one bridges the gap, one brings back what broke down, and OPFOR has a recovery vehicle of its own.
 
 [b]This pack contains the same files as the separate mods. You need either the pack or the separate mods, not both.[/b]
 
@@ -8,12 +8,13 @@ Three vehicles for combat engineers in one mod: one opens the lane, one bridges 
 [*]M1150 ABV: mine plow, line charges, lane marking, .50 cal M2 and reactive armour
 [*]M1110 JAB: working 19.2 m bridge that carries tanks and can be picked up from either end
 [*]M88A2 Hercules: crane, winch, towing and repair
-[*]Woodland and sand paint for all three
+[*]BREM-1 for OPFOR: crane that turns left and right, winch, towing, blade and repair
+[*]Woodland and sand paint for the BLUFOR vehicles, green and three-colour camouflage for the BREM-1
 [/list]
 
 [h2]How to use it[/h2]
 [list]
-[*]Find the vehicles in Eden or Zeus under BLUFOR, NATO, Tanks
+[*]Find the vehicles in Eden or Zeus under BLUFOR, NATO, Tanks, and the BREM-1 under OPFOR, CSAT, Tanks
 [*]While you sit in the vehicle, use the ACE self interaction menu, or the action menu (mouse wheel) without ACE
 [*]Missions made with the separate mods work with the pack
 [/list]

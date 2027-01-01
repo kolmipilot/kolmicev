@@ -10,6 +10,7 @@ class CfgPatches {
         requiredAddons[] = {
             "cba_main",
             "kolmiabv_vehicle",
+            "kolmibrem_vehicle",
             "kolmihercules_vehicle",
             "kolmijab_vehicle"
         };

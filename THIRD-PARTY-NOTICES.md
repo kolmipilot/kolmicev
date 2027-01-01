@@ -71,12 +71,13 @@ https://github.com/CBATeam/CBA_A3/blob/master/LICENSE.md
 
 ## Vehicles
 
-The release of this mod contains the unchanged releases of three other mods by
+The release of this mod contains the unchanged releases of four other mods by
 kolmipilot. Their third-party notices are in the folder `notices` of the release:
 
 - [kolmipilot's Assault Breacher Vehicle](https://github.com/kolmipilot/kolmiabv/blob/main/THIRD-PARTY-NOTICES.md)
 - [kolmipilot's Joint Assault Bridge](https://github.com/kolmipilot/kolmijab/blob/main/THIRD-PARTY-NOTICES.md)
 - [kolmipilot's M88A2 Hercules](https://github.com/kolmipilot/kolmihercules/blob/main/THIRD-PARTY-NOTICES.md)
+- [kolmipilot's BREM-1](https://github.com/kolmipilot/kolmibrem/blob/main/THIRD-PARTY-NOTICES.md)
 
 The hulls of the M1150 ABV and the M1110 JAB are derived from "M1150 ABV Breacher –
 US Army (WARNO mod)" by [rran81](https://sketchfab.com/rran81):
