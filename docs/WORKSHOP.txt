@@ -6,7 +6,7 @@ Four vehicles for combat engineers in one mod: one opens the lane, one bridges t
 [h2]Features[/h2]
 [list]
 [*]M1150 ABV: mine plow, line charges, lane marking, .50 cal M2 and reactive armour
-[*]M1110 JAB: working 19.2 m bridge that carries tanks and can be picked up from either end
+[*]M1110 JAB: working 20.7 m bridge that carries tanks and can be picked up from either end
 [*]M88A2 Hercules: crane, winch, towing and repair
 [*]BREM-1 for OPFOR: crane that turns left and right, winch, towing, blade and repair
 [*]Woodland and sand paint for the BLUFOR vehicles, green and three-colour camouflage for the BREM-1
@@ -38,6 +38,7 @@ Four vehicles for combat engineers in one mod: one opens the lane, one bridges t
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3865303015]kolmipilot's Assault Breacher Vehicle, separate[/url]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3865308529]kolmipilot's Joint Assault Bridge, separate[/url]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3865307469]kolmipilot's M88A2 Hercules, separate[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3868170441]kolmipilot's BREM-1, separate[/url]
 [/list]
 
 [h2]Credits and license[/h2]

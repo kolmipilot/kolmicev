@@ -2,9 +2,9 @@
 
 Versions follow `major.minor.patch`.
 
-## 1.5.0 - unreleased
+## 1.5.0 - 2027-01-01
 
-- New vehicle: kolmipilot's BREM-1 1.0.0, a recovery vehicle for OPFOR with a crane that turns, a winch, towing and a blade
+- New vehicle: kolmipilot's BREM-1 1.0.0, a recovery vehicle for OPFOR with a crane that turns, a winch, towing and a blade. It works with and without ACE
 - The ABV stays at 1.4.0, the JAB and the M88A2 Hercules at 1.2.0
 
 ## 1.4.0 - 2026-12-31

@@ -32,9 +32,9 @@
 | Vehicle | Job | Also available alone |
 |---|---|---|
 | **M1150 ABV** | Clears lanes through minefields with a plow and line charges, and marks them | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865303015), [GitHub](https://github.com/kolmipilot/kolmiabv) |
-| **M1110 JAB** | Lays a 19.2 m bridge that carries tanks, and picks it up again | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865308529), [GitHub](https://github.com/kolmipilot/kolmijab) |
+| **M1110 JAB** | Lays a 20.7 m bridge that carries tanks, and picks it up again | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865308529), [GitHub](https://github.com/kolmipilot/kolmijab) |
 | **M88A2 Hercules** | Lifts, winches, tows and repairs damaged vehicles | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865307469), [GitHub](https://github.com/kolmipilot/kolmihercules) |
-| **BREM-1** (OPFOR) | Lifts, winches, tows and repairs damaged vehicles, with a crane that turns | [GitHub](https://github.com/kolmipilot/kolmibrem) |
+| **BREM-1** (OPFOR) | Lifts, winches, tows and repairs damaged vehicles, with a crane that turns | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3868170441), [GitHub](https://github.com/kolmipilot/kolmibrem) |
 
 The BLUFOR vehicles come in woodland and sand, the BREM-1 in green and three-colour camouflage.
 
